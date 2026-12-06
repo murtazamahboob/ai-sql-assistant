@@ -1,0 +1,24 @@
+How many customers are there?
+How many orders are there?
+How many products are there?
+How many orders were cancelled?
+What is the total revenue?
+What is the average order value?
+What is the total revenue in June 2026?
+Top 3 customers by total spend
+Top 3 customers by number of orders
+Top 3 products by revenue
+Top 3 products by quantity sold
+Top 3 products by average rating
+List all electronics products
+List products under $30
+List the most expensive product
+List customers from Lahore
+List gold customers
+List delivered orders
+Revenue by category
+Revenue by month
+List orders by Ayesha Khan
+What is the average rating of the Wireless Mouse?
+List low stock products
+List orders after 2026-09-01
