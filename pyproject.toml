@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-sql-assistant"
+version = "1.0.0"
+description = "Ask a database a question in plain English and get safe, explained SQL: a rule-based NL-to-SQL assistant with a read-only safety gate, plain-English explanations and a 24-question benchmark — offline, deterministic, standard library only, no model, no API key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+sqlassist = "sqlassist.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
